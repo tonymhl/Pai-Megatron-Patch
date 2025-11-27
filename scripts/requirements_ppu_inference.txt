@@ -1,0 +1,38 @@
+# 千问模型推理依赖 - 适用于平头哥PPU环境
+# 安装命令: pip install -r requirements_ppu_inference.txt -i https://mirrors.aliyun.com/pypi/simple/
+
+# 核心依赖
+# 注意: PyTorch需要使用阿里云提供的PPU适配版本，请手动安装
+# torch>=2.0.0  # 需要PPU版本
+
+# Transformers生态
+transformers>=4.40.0
+accelerate>=0.27.0
+safetensors>=0.4.0
+
+# 分词器依赖
+sentencepiece>=0.1.99
+tiktoken>=0.5.0
+protobuf>=3.20.0
+
+# 模型下载
+modelscope>=1.10.0
+
+# 高性能推理 (可选,需PPU支持)
+# vllm>=0.4.0  # 需要确认PPU兼容性
+
+# API客户端
+openai>=1.0.0
+httpx>=0.24.0
+
+# 工具库
+einops>=0.7.0
+scipy>=1.10.0
+numpy>=1.24.0
+tqdm>=4.65.0
+
+# 可选: 量化支持
+# bitsandbytes>=0.41.0  # 需要确认PPU兼容性
+
+# 可选: Flash Attention
+# flash-attn>=2.4.0  # 需要确认PPU兼容性
